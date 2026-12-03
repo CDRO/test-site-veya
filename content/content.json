@@ -50,7 +50,7 @@
       "de": "Lune Ardente: eine Stimme, ein Cello und Geschichten, geschrieben zwischen See und Bergen.\n\nNach zehn Jahren in Orchestern der Romandie schreibt sie seit 2021 eigene Lieder. Ihr erstes Album «Marée basse» erschien im Frühling 2025.",
       "en": "Lune Ardente is a voice, a cello and stories written between the lake and the mountains.\n\nAfter ten years in orchestras across French-speaking Switzerland, she has been writing her own songs since 2021. Her first album, “Marée basse”, came out in spring 2025."
     },
-    "photo": null
+    "photo": "pho-mx79a0xm8xp0nx"
   },
   "gigs": [
     {
@@ -143,6 +143,15 @@
         "en": "Lune Ardente on stage, backlit in gold"
       },
       "inGallery": false
+    },
+    {
+      "id": "pho-mx79a0xm8xp0nx",
+      "file": "images/portrait-mx79a0xm.jpg",
+      "alt": {
+        "fr": "Portrait de Lune Ardente avec son violoncelle"
+      },
+      "inGallery": false,
+      "credit": "Exemple"
     }
   ],
   "contact": {
