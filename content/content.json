@@ -3,7 +3,9 @@
   "site": {
     "artistName": "",
     "languages": [
-      "fr"
+      "fr",
+      "de",
+      "en"
     ],
     "defaultLanguage": "fr",
     "theme": "scene",
@@ -31,6 +33,10 @@
       {
         "id": "contact",
         "visible": true
+      },
+      {
+        "id": "music",
+        "visible": true
       }
     ]
   },
@@ -39,6 +45,7 @@
     "photo": null
   },
   "gigs": [],
+  "tracks": [],
   "videos": [],
   "photos": [],
   "contact": {
