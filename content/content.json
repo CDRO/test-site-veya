@@ -12,7 +12,8 @@
     "preset": "nuit",
     "fontPair": "classique",
     "tagline": {
-      "fr": "Chanson folk et violoncelle, de Lausanne"
+      "fr": "Chanson folk et violoncelle, de Lausanne",
+      "de": "Folk-Chanson und Cello aus Lausanne"
     },
     "heroPhoto": null,
     "sections": [
