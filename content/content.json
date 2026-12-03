@@ -93,6 +93,16 @@
       "venue": "Festival du Lac",
       "city": "Vevey",
       "country": "Suisse"
+    },
+    {
+      "id": "gig-mx79w1c9i8f8yn",
+      "date": "2026-12-18",
+      "venue": "Bikini Test",
+      "city": "La Chaux-de-Fonds",
+      "time": "21:00",
+      "note": {
+        "fr": "Billets vendus sur place"
+      }
     }
   ],
   "tracks": [
