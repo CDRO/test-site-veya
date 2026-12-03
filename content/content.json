@@ -82,7 +82,8 @@
       "city": "Nyon",
       "country": "Suisse",
       "note": {
-        "fr": "Entrée libre"
+        "fr": "Entrée libre",
+        "de": "Eintritt frei"
       }
     }
   ],
