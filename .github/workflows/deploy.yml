@@ -30,6 +30,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { path: site }
+      - name: Check access to the Veya system repo
+        env: { HAS_TOKEN: "${{ secrets.VEYA_TOKEN != '' }}" }
+        run: |
+          if [ "$HAS_TOKEN" != "true" ]; then
+            echo "::warning::No VEYA_TOKEN secret. If $VEYA_REPO is private, the next step fails with 'repository not found'. Add VEYA_TOKEN: a fine-grained token with read-only Contents access to $VEYA_REPO (Settings > Secrets and variables > Actions)."
+          fi
       - uses: actions/checkout@v4
         with:
           repository: ${{ env.VEYA_REPO }}
