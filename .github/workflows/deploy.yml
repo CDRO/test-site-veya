@@ -1,0 +1,82 @@
+# Builds the musician's site from content/ with the Veya system and deploys it.
+# Runs on every publish (push to main), daily (so past gigs move to the archive),
+# and by hand from the Actions tab.
+name: Build and deploy site
+
+on:
+  push:
+    branches: [main]
+    paths: ['content/**', '.github/workflows/deploy.yml']
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+env:
+  VEYA_REPO: ${{ vars.VEYA_REPO || 'CDRO/Veya' }}
+  VEYA_REF: ${{ vars.VEYA_REF || 'main' }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: site }
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ env.VEYA_REPO }}
+          ref: ${{ env.VEYA_REF }}
+          path: veya
+          # The Veya repo is private: VEYA_TOKEN is a fine-grained token with read-only
+          # Contents access to it. Not needed if Veya is public.
+          token: ${{ secrets.VEYA_TOKEN || github.token }}
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: veya/package-lock.json }
+      # Build-time tools only (sharp for image sizes); nothing from npm ends up on the site.
+      - run: npm ci
+        working-directory: veya
+      - run: node veya/build/build.js --content site/content --out dist
+        env: { TZ: Europe/Zurich }
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: dist }
+      - uses: actions/upload-artifact@v4
+        with: { name: site, path: dist, retention-days: 7 }
+
+  # Default target: GitHub Pages.
+  pages:
+    if: ${{ vars.DEPLOY_TARGET == '' || vars.DEPLOY_TARGET == 'pages' }}
+    needs: build
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: '${{ steps.deploy.outputs.page_url }}' }
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
+
+  # Other hosts: set repository variable DEPLOY_TARGET=rsync and the secrets
+  # DEPLOY_HOST, DEPLOY_USER, DEPLOY_PATH, DEPLOY_SSH_KEY (and optionally DEPLOY_PORT).
+  rsync:
+    if: ${{ vars.DEPLOY_TARGET == 'rsync' }}
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { name: site, path: dist }
+      - name: Upload with rsync over SSH
+        env:
+          KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          HOST: ${{ secrets.DEPLOY_HOST }}
+          USER: ${{ secrets.DEPLOY_USER }}
+          DEST: ${{ secrets.DEPLOY_PATH }}
+          PORT: ${{ secrets.DEPLOY_PORT || '22' }}
+        run: |
+          install -m 600 /dev/null ~/key && printf '%s\n' "$KEY" > ~/key
+          ssh-keyscan -p "$PORT" "$HOST" >> ~/.ssh_known 2>/dev/null
+          rsync -rlz --delete -e "ssh -p $PORT -i ~/key -o UserKnownHostsFile=$HOME/.ssh_known" dist/ "$USER@$HOST:$DEST/"

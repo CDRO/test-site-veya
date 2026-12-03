@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "site": {
+    "artistName": "",
+    "languages": [
+      "fr"
+    ],
+    "defaultLanguage": "fr",
+    "theme": "scene",
+    "preset": "nuit",
+    "fontPair": "classique",
+    "tagline": {},
+    "heroPhoto": null,
+    "sections": [
+      {
+        "id": "bio",
+        "visible": true
+      },
+      {
+        "id": "gigs",
+        "visible": true
+      },
+      {
+        "id": "videos",
+        "visible": true
+      },
+      {
+        "id": "gallery",
+        "visible": true
+      },
+      {
+        "id": "contact",
+        "visible": true
+      }
+    ]
+  },
+  "bio": {
+    "text": {},
+    "photo": null
+  },
+  "gigs": [],
+  "videos": [],
+  "photos": [],
+  "contact": {
+    "email": "",
+    "bookingEmail": "",
+    "phone": "",
+    "links": []
+  }
+}
