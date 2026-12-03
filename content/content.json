@@ -54,20 +54,6 @@
   },
   "gigs": [
     {
-      "id": "gig-mx799vcre66w3p",
-      "date": "2026-12-12",
-      "venue": "Le Bourg",
-      "city": "Lausanne",
-      "time": "20:30",
-      "country": "Suisse",
-      "ticketUrl": "https://example.com/billets/bourg",
-      "note": {
-        "fr": "Avec invités",
-        "de": "Mit Gästen",
-        "en": "With guests"
-      }
-    },
-    {
       "id": "gig-mx799vpubtxoum",
       "date": "2027-01-23",
       "venue": "Bad Bonn",
@@ -93,6 +79,16 @@
       "venue": "Festival du Lac",
       "city": "Vevey",
       "country": "Suisse"
+    },
+    {
+      "id": "gig-mx79w1c9i8f8yn",
+      "date": "2026-12-18",
+      "venue": "Bikini Test",
+      "city": "La Chaux-de-Fonds",
+      "time": "21:00",
+      "note": {
+        "fr": "Billets vendus sur place"
+      }
     }
   ],
   "tracks": [
