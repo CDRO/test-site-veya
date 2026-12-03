@@ -121,7 +121,16 @@
       }
     }
   ],
-  "videos": [],
+  "videos": [
+    {
+      "id": "vid-mx799x1muv6hhf",
+      "provider": "youtube",
+      "videoId": "aqz-KE-bpKQ",
+      "title": {
+        "fr": "Marée basse (live)"
+      }
+    }
+  ],
   "photos": [],
   "contact": {
     "email": "",
