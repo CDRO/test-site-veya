@@ -74,6 +74,16 @@
       "city": "Düdingen",
       "time": "21:00",
       "country": "Suisse"
+    },
+    {
+      "id": "gig-mx799vto1undhc",
+      "date": "2027-02-14",
+      "venue": "La Parenthèse",
+      "city": "Nyon",
+      "country": "Suisse",
+      "note": {
+        "fr": "Entrée libre"
+      }
     }
   ],
   "tracks": [],
