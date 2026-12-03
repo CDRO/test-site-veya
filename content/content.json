@@ -107,6 +107,16 @@
         "de": "Marée basse",
         "en": "Marée basse"
       }
+    },
+    {
+      "id": "trk-mx799wnwz5d6f7",
+      "provider": "youtube",
+      "kind": "track",
+      "ref": "aqz-KE-bpKQ",
+      "link": "https://music.youtube.com/watch?v=aqz-KE-bpKQ",
+      "title": {
+        "fr": "Le phare (single)"
+      }
     }
   ],
   "videos": [],
