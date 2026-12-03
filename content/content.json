@@ -1,23 +1,33 @@
 {
   "version": 1,
   "site": {
-    "artistName": "",
+    "artistName": "Lune Ardente",
     "languages": [
-      "fr"
+      "fr",
+      "de",
+      "en"
     ],
     "defaultLanguage": "fr",
     "theme": "scene",
     "preset": "nuit",
     "fontPair": "classique",
-    "tagline": {},
-    "heroPhoto": null,
+    "tagline": {
+      "fr": "Chanson folk et violoncelle, de Lausanne",
+      "de": "Folk-Chanson und Cello aus Lausanne",
+      "en": "Folk songs and cello from Lausanne"
+    },
+    "heroPhoto": "pho-mx79a0hvt3mrkc",
     "sections": [
       {
-        "id": "bio",
+        "id": "gigs",
         "visible": true
       },
       {
-        "id": "gigs",
+        "id": "music",
+        "visible": true
+      },
+      {
+        "id": "bio",
         "visible": true
       },
       {
@@ -35,16 +45,150 @@
     ]
   },
   "bio": {
-    "text": {},
-    "photo": null
+    "text": {
+      "fr": "Lune Ardente, c’est une voix, un violoncelle et des histoires écrites entre le lac et les montagnes.\n\nAprès dix ans dans les orchestres de Suisse romande, elle écrit ses propres chansons depuis 2021. Son premier album, « Marée basse », est sorti au printemps 2025.",
+      "de": "Lune Ardente: eine Stimme, ein Cello und Geschichten, geschrieben zwischen See und Bergen.\n\nNach zehn Jahren in Orchestern der Romandie schreibt sie seit 2021 eigene Lieder. Ihr erstes Album «Marée basse» erschien im Frühling 2025.",
+      "en": "Lune Ardente is a voice, a cello and stories written between the lake and the mountains.\n\nAfter ten years in orchestras across French-speaking Switzerland, she has been writing her own songs since 2021. Her first album, “Marée basse”, came out in spring 2025."
+    },
+    "photo": "pho-mx79a0xm8xp0nx"
   },
-  "gigs": [],
-  "videos": [],
-  "photos": [],
+  "gigs": [
+    {
+      "id": "gig-mx799vcre66w3p",
+      "date": "2026-12-12",
+      "venue": "Le Bourg",
+      "city": "Lausanne",
+      "time": "20:30",
+      "country": "Suisse",
+      "ticketUrl": "https://example.com/billets/bourg",
+      "note": {
+        "fr": "Avec invités",
+        "de": "Mit Gästen",
+        "en": "With guests"
+      }
+    },
+    {
+      "id": "gig-mx799vpubtxoum",
+      "date": "2027-01-23",
+      "venue": "Bad Bonn",
+      "city": "Düdingen",
+      "time": "21:00",
+      "country": "Suisse"
+    },
+    {
+      "id": "gig-mx799vto1undhc",
+      "date": "2027-02-14",
+      "venue": "La Parenthèse",
+      "city": "Nyon",
+      "country": "Suisse",
+      "note": {
+        "fr": "Entrée libre",
+        "de": "Eintritt frei",
+        "en": "Free entry"
+      }
+    },
+    {
+      "id": "gig-mx799w63bk2obf",
+      "date": "2026-10-04",
+      "venue": "Festival du Lac",
+      "city": "Vevey",
+      "country": "Suisse"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "trk-mx799wa7mbr1ne",
+      "provider": "soundcloud",
+      "kind": "track",
+      "ref": "https://soundcloud.com/example-artist/maree-basse",
+      "link": "https://soundcloud.com/example-artist/maree-basse",
+      "title": {
+        "fr": "Marée basse",
+        "de": "Marée basse",
+        "en": "Marée basse"
+      }
+    },
+    {
+      "id": "trk-mx799wnwz5d6f7",
+      "provider": "youtube",
+      "kind": "track",
+      "ref": "aqz-KE-bpKQ",
+      "link": "https://music.youtube.com/watch?v=aqz-KE-bpKQ",
+      "title": {
+        "fr": "Le phare (single)",
+        "de": "Le phare (Single)",
+        "en": "Le phare (single)"
+      }
+    }
+  ],
+  "videos": [
+    {
+      "id": "vid-mx799x1muv6hhf",
+      "provider": "youtube",
+      "videoId": "aqz-KE-bpKQ",
+      "title": {
+        "fr": "Marée basse (live)",
+        "de": "Marée basse (live)",
+        "en": "Marée basse (live)"
+      }
+    }
+  ],
+  "photos": [
+    {
+      "id": "pho-mx79a0hvt3mrkc",
+      "file": "images/scene-hero-mx79a0hv.jpg",
+      "alt": {
+        "fr": "Lune Ardente sur scène, éclairée en contre-jour doré",
+        "de": "Lune Ardente auf der Bühne im goldenen Gegenlicht",
+        "en": "Lune Ardente on stage, backlit in gold"
+      },
+      "inGallery": false
+    },
+    {
+      "id": "pho-mx79a0xm8xp0nx",
+      "file": "images/portrait-mx79a0xm.jpg",
+      "alt": {
+        "fr": "Portrait de Lune Ardente avec son violoncelle",
+        "de": "Porträt von Lune Ardente mit Cello",
+        "en": "Portrait of Lune Ardente with her cello"
+      },
+      "inGallery": false,
+      "credit": "Exemple"
+    },
+    {
+      "id": "pho-mx79a1e2rxyl7c",
+      "file": "images/live-1-mx79a1e2.jpg",
+      "alt": {
+        "fr": "Concert au Bourg, lumière violette",
+        "de": "Konzert im Bourg, violettes Licht",
+        "en": "Concert at Le Bourg, purple light"
+      },
+      "inGallery": true
+    },
+    {
+      "id": "pho-mx79a1t2hyv70p",
+      "file": "images/live-2-mx79a1t2.jpg",
+      "alt": {
+        "fr": "Concert en plein air à Vevey",
+        "de": "Open-Air-Konzert in Vevey",
+        "en": "Open-air concert in Vevey"
+      },
+      "inGallery": true
+    }
+  ],
   "contact": {
-    "email": "",
-    "bookingEmail": "",
+    "email": "bonjour@example.com",
+    "bookingEmail": "booking@example.com",
     "phone": "",
-    "links": []
+    "links": [
+      {
+        "platform": "instagram",
+        "url": "https://instagram.com/example"
+      },
+      {
+        "platform": "bandcamp",
+        "url": "https://example.bandcamp.com"
+      }
+    ]
   }
 }
