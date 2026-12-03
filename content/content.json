@@ -19,11 +19,15 @@
     "heroPhoto": "pho-mx79a0hvt3mrkc",
     "sections": [
       {
-        "id": "bio",
+        "id": "gigs",
         "visible": true
       },
       {
-        "id": "gigs",
+        "id": "music",
+        "visible": true
+      },
+      {
+        "id": "bio",
         "visible": true
       },
       {
@@ -36,10 +40,6 @@
       },
       {
         "id": "contact",
-        "visible": true
-      },
-      {
-        "id": "music",
         "visible": true
       }
     ]
