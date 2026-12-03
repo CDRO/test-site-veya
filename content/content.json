@@ -11,7 +11,9 @@
     "theme": "scene",
     "preset": "nuit",
     "fontPair": "classique",
-    "tagline": {},
+    "tagline": {
+      "fr": "Chanson folk et violoncelle, de Lausanne"
+    },
     "heroPhoto": null,
     "sections": [
       {
