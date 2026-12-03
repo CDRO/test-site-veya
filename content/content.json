@@ -16,7 +16,7 @@
       "de": "Folk-Chanson und Cello aus Lausanne",
       "en": "Folk songs and cello from Lausanne"
     },
-    "heroPhoto": null,
+    "heroPhoto": "pho-mx79a0hvt3mrkc",
     "sections": [
       {
         "id": "bio",
@@ -133,7 +133,16 @@
       }
     }
   ],
-  "photos": [],
+  "photos": [
+    {
+      "id": "pho-mx79a0hvt3mrkc",
+      "file": "images/scene-hero-mx79a0hv.jpg",
+      "alt": {
+        "fr": "Lune Ardente sur scène, éclairée en contre-jour doré"
+      },
+      "inGallery": false
+    }
+  ],
   "contact": {
     "email": "",
     "bookingEmail": "",
