@@ -45,7 +45,9 @@
     ]
   },
   "bio": {
-    "text": {},
+    "text": {
+      "fr": "Lune Ardente, c’est une voix, un violoncelle et des histoires écrites entre le lac et les montagnes.\n\nAprès dix ans dans les orchestres de Suisse romande, elle écrit ses propres chansons depuis 2021. Son premier album, « Marée basse », est sorti au printemps 2025."
+    },
     "photo": null
   },
   "gigs": [],
