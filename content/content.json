@@ -177,8 +177,8 @@
     }
   ],
   "contact": {
-    "email": "",
-    "bookingEmail": "",
+    "email": "bonjour@example.com",
+    "bookingEmail": "booking@example.com",
     "phone": "",
     "links": []
   }
