@@ -154,6 +154,14 @@
       },
       "inGallery": false,
       "credit": "Exemple"
+    },
+    {
+      "id": "pho-mx79a1e2rxyl7c",
+      "file": "images/live-1-mx79a1e2.jpg",
+      "alt": {
+        "fr": "Concert au Bourg, lumière violette"
+      },
+      "inGallery": true
     }
   ],
   "contact": {
