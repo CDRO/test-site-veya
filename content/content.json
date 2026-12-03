@@ -66,6 +66,14 @@
         "de": "Mit Gästen",
         "en": "With guests"
       }
+    },
+    {
+      "id": "gig-mx799vpubtxoum",
+      "date": "2027-01-23",
+      "venue": "Bad Bonn",
+      "city": "Düdingen",
+      "time": "21:00",
+      "country": "Suisse"
     }
   ],
   "tracks": [],
