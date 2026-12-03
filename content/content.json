@@ -184,6 +184,10 @@
       {
         "platform": "instagram",
         "url": "https://instagram.com/example"
+      },
+      {
+        "platform": "bandcamp",
+        "url": "https://example.bandcamp.com"
       }
     ]
   }
