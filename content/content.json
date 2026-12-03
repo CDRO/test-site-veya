@@ -95,7 +95,18 @@
       "country": "Suisse"
     }
   ],
-  "tracks": [],
+  "tracks": [
+    {
+      "id": "trk-mx799wa7mbr1ne",
+      "provider": "soundcloud",
+      "kind": "track",
+      "ref": "https://soundcloud.com/example-artist/maree-basse",
+      "link": "https://soundcloud.com/example-artist/maree-basse",
+      "title": {
+        "fr": "Marée basse"
+      }
+    }
+  ],
   "videos": [],
   "photos": [],
   "contact": {
