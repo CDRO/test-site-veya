@@ -180,6 +180,11 @@
     "email": "bonjour@example.com",
     "bookingEmail": "booking@example.com",
     "phone": "",
-    "links": []
+    "links": [
+      {
+        "platform": "instagram",
+        "url": "https://instagram.com/example"
+      }
+    ]
   }
 }
