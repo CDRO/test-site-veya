@@ -54,20 +54,6 @@
   },
   "gigs": [
     {
-      "id": "gig-mx799vcre66w3p",
-      "date": "2026-12-12",
-      "venue": "Le Bourg",
-      "city": "Lausanne",
-      "time": "20:30",
-      "country": "Suisse",
-      "ticketUrl": "https://example.com/billets/bourg",
-      "note": {
-        "fr": "Avec invités",
-        "de": "Mit Gästen",
-        "en": "With guests"
-      }
-    },
-    {
       "id": "gig-mx799vpubtxoum",
       "date": "2027-01-23",
       "venue": "Bad Bonn",
