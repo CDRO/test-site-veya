@@ -63,7 +63,8 @@
       "ticketUrl": "https://example.com/billets/bourg",
       "note": {
         "fr": "Avec invités",
-        "de": "Mit Gästen"
+        "de": "Mit Gästen",
+        "en": "With guests"
       }
     }
   ],
